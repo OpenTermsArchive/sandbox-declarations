@@ -18,8 +18,9 @@ jobs:
       statuses: write
       pull-requests: write
       issues: write
-    uses: anthelia-tech/declarations-auto-merge/.github/workflows/auto-merge.yml@e78f4398d2315b273fb57cea866e33abd07a6d55 # v1.0.0
+    uses: anthelia-tech/declarations-auto-merge/.github/workflows/auto-merge.yml@5ef33d990f28fe6f52aa764090585917faab41f8 # v1.1.0
     with:
       app-client-id: ${{ vars.AUTO_MERGE_APP_CLIENT_ID }}
+      required-checks: validate_metadata, validate_schema, lint, validate_modified_declarations
     secrets:
       AUTO_MERGE_APP_PRIVATE_KEY: ${{ secrets.AUTO_MERGE_APP_PRIVATE_KEY }}
