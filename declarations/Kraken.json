@@ -4,7 +4,7 @@
     "Terms of Service": {
       "fetch": "https://www.kraken.com/en-us/legal/global-terms",
       "select": [
-        "main"
+        "body main"
       ],
       "executeClientScripts": true
     },

@@ -17,6 +17,14 @@
       },
       "executeClientScripts": true,
       "validUntil": "2025-01-27T06:09:20Z"
+    },
+    {
+      "fetch": "https://www.kraken.com/en-us/legal/global-terms",
+      "select": [
+        "main"
+      ],
+      "executeClientScripts": true,
+      "validUntil": "2026-12-13T20:00:00Z"
     }
   ],
   "Privacy Policy": [
