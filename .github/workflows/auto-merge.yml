@@ -21,6 +21,6 @@ jobs:
     uses: anthelia-tech/declarations-auto-merge/.github/workflows/auto-merge.yml@5ef33d990f28fe6f52aa764090585917faab41f8 # v1.1.0
     with:
       app-client-id: ${{ vars.AUTO_MERGE_APP_CLIENT_ID }}
-      required-checks: validate_metadata, validate_schema, lint, validate_modified_declarations
+      required-checks: validate_metadata, validate_schema, lint, validate_modified_declarations, absent_check
     secrets:
       AUTO_MERGE_APP_PRIVATE_KEY: ${{ secrets.AUTO_MERGE_APP_PRIVATE_KEY }}
